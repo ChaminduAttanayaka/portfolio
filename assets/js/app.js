@@ -400,16 +400,14 @@ function initTerminalCli() {
 <p class="cli-output">&bull; <strong>Network &amp; Virtualization:</strong> Cisco Routers/Switches/ASA Firewalls, VMware ESXi 8 &amp; vCenter 8.0, 2000+ VoIP IP Telephony, RRDtool</p>
 `,
     repos: () => `
-<p class="cli-output cyan-text">✦ Featured Open-Source Repositories (9 Production Codebases):</p>
+<p class="cli-output cyan-text">✦ Featured Open-Source Repositories (7 Production Codebases):</p>
 <p class="cli-output">1. <a href="https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform" target="_blank" class="cyan-text"><strong>jmeter-aws-load-testing-platform</strong></a> - JMeter + Terraform + Jenkins + Docker + AWS automated API load testing</p>
 <p class="cli-output">2. <a href="https://github.com/ChaminduAttanayaka/observability-eks-fargate" target="_blank" class="cyan-text"><strong>observability-eks-fargate</strong></a> - Prometheus &amp; Grafana on EKS Fargate with Helm &amp; Amazon EFS persistence</p>
 <p class="cli-output">3. <a href="https://github.com/ChaminduAttanayaka/observability-azure-node" target="_blank" class="cyan-text"><strong>observability-azure-node</strong></a> - Prometheus &amp; Grafana monitoring on Azure AKS worker nodes</p>
 <p class="cli-output">4. <a href="https://github.com/ChaminduAttanayaka/grafana-backup-restore-toolkit" target="_blank" class="cyan-text"><strong>grafana-backup-restore-toolkit</strong></a> - Bash automation for dashboards, folders, and datasources via HTTP API</p>
-<p class="cli-output">5. <a href="https://github.com/ChaminduAttanayaka/jenkins-kubernetes-hpa-manager" target="_blank" class="cyan-text"><strong>jenkins-kubernetes-hpa-manager</strong></a> - Automated Jenkins pipeline for Kubernetes HPA CPU/memory autoscaling</p>
-<p class="cli-output">6. <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-poddisruptionbudget-manager" target="_blank" class="cyan-text"><strong>jenkins-eks-poddisruptionbudget-manager</strong></a> - Production PDB policy management on Amazon EKS</p>
-<p class="cli-output">7. <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-rollout-restart" target="_blank" class="cyan-text"><strong>jenkins-eks-rollout-restart</strong></a> - Controlled zero-downtime rolling restart pipeline for EKS workloads</p>
-<p class="cli-output">8. <a href="https://github.com/ChaminduAttanayaka/jenkins-ecr-docker-image-builder" target="_blank" class="cyan-text"><strong>jenkins-ecr-docker-image-builder</strong></a> - Reusable Jenkins CI/CD pipeline for versioned Docker builds to Amazon ECR</p>
-<p class="cli-output">9. <a href="https://github.com/ChaminduAttanayaka/nexus-repository-mirror" target="_blank" class="cyan-text"><strong>nexus-repository-mirror</strong></a> - Robust Bash automation tool for Sonatype Nexus artifact replication</p>
+<p class="cli-output">5. <a href="https://github.com/ChaminduAttanayaka/terraform-aws-eks-baseline" target="_blank" class="cyan-text"><strong>terraform-aws-eks-baseline</strong></a> - Secure-by-default Terraform module for Amazon EKS with VPC, IRSA and add-ons</p>
+<p class="cli-output">6. <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-ops-toolkit" target="_blank" class="cyan-text"><strong>jenkins-eks-ops-toolkit</strong></a> - Jenkins pipelines for EKS HPA, PDB, rollout restarts and ECR image builds</p>
+<p class="cli-output">7. <a href="https://github.com/ChaminduAttanayaka/nexus-repository-mirror" target="_blank" class="cyan-text"><strong>nexus-repository-mirror</strong></a> - Robust Bash automation tool for Sonatype Nexus artifact replication</p>
 `,
     certs: () => `
 <p class="cli-output green-text">✦ 12+ Verified Credly &amp; Professional Certifications:</p>
