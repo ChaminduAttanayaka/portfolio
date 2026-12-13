@@ -377,7 +377,7 @@ function initTerminalCli() {
 <p class="cli-output">&bull; <strong>skills</strong>     - Complete technology stack &amp; cloud-native tools</p>
 <p class="cli-output">&bull; <strong>repos</strong>      - 9 Open-source production repositories with GitHub links</p>
 <p class="cli-output">&bull; <strong>certs</strong>      - 12+ Credly verified certifications (AWS SAP, SAA, SOA, AZ-104)</p>
-<p class="cli-output">&bull; <strong>exp</strong>        - Industry experience (GIG Gulf, Dialog Genie, NOC Support)</p>
+<p class="cli-output">&bull; <strong>exp</strong>        - Industry experience (insurance, telecom, NOC support)</p>
 <p class="cli-output">&bull; <strong>status</strong>     - Real-time cloud cluster &amp; telemetry monitoring</p>
 <p class="cli-output">&bull; <strong>contact</strong>    - Email, LinkedIn, GitHub, and Credly profile channels</p>
 <p class="cli-output">&bull; <strong>clear</strong>      - Clear terminal output stream</p>
@@ -424,9 +424,9 @@ function initTerminalCli() {
 `,
     exp: () => `
 <p class="cli-output cyan-text">✦ Professional Experience &amp; Enterprise Client Engagements:</p>
-<p class="cli-output">&bull; <strong>DevOps Engineer</strong> (Jan 2024 &ndash; Present)</p>
-<p class="cli-output">&nbsp;&nbsp;&bull; <em>GIG Gulf Insurance:</em> EC2 kernel updates, NGINX patches, CAB governance, AWS CloudWatch/Lambda alerts, Jenkins CI/CD, WSO2 API/micro-integrations, Helm Prometheus/Grafana monitoring, SSL/TLS expiry automation.</p>
-<p class="cli-output">&nbsp;&nbsp;&bull; <em>Dialog Genie:</em> Multi-VPC network integration, Amazon EKS dedicated node groups, full Prometheus/Grafana/Alertmanager observability, Elastic Stack on EKS, HPA autoscaling, L2/L3 production SRE support.</p>
+<p class="cli-output">&bull; <strong>DevOps Engineer @ Millennium IT ESP</strong> (Jan 2024 &ndash; Present)</p>
+<p class="cli-output">&nbsp;&nbsp;&bull; <em>A regional insurance group:</em> EC2 kernel updates, NGINX patches, CAB governance, AWS CloudWatch/Lambda alerts, Jenkins CI/CD, WSO2 API/micro-integrations, Helm Prometheus/Grafana monitoring, SSL/TLS expiry automation.</p>
+<p class="cli-output">&nbsp;&nbsp;&bull; <em>A telecom digital-services provider:</em> Multi-VPC network integration, Amazon EKS dedicated node groups, full Prometheus/Grafana/Alertmanager observability, Elastic Stack on EKS, HPA autoscaling, L2/L3 production SRE support.</p>
 <p class="cli-output">&bull; <strong>System Support Engineer</strong> (Jun 2023 &ndash; Jan 2024)</p>
 <p class="cli-output">&bull; <strong>NOC Support @ Sri Lankan Airlines</strong> (Oct 2022 &ndash; Jun 2023)</p>
 <p class="cli-output">&nbsp;&nbsp;&bull; L1/L2 24/7 support for Sri Lanka's largest Cisco network: 10+ WAN sites, 200+ switches/routers, 100+ APs, 2000+ VoIP endpoints.</p>
