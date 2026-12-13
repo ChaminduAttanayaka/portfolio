@@ -1,5 +1,5 @@
 /**
- * Chamindu Attanayaka — Portfolio Interactive Application Engine
+ * Chamindu Attanayaka - Portfolio Interactive Application Engine
  * Includes: Lenis Smooth Scroll, Typewriter, Constellation Canvas, 3D Tilt, Scroll Observer, Counter Up, Interactive Terminal, & Project Filters.
  */
 
@@ -384,7 +384,7 @@ function initTerminalCli() {
 `,
     whoami: () => `
 <p class="cli-output cyan-text">✦ Executive Profile:</p>
-<p class="cli-output"><strong>Chamindu Attanayaka</strong> — DevOps Engineer &amp; Platform Architect</p>
+<p class="cli-output"><strong>Chamindu Attanayaka</strong> - DevOps Engineer &amp; Platform Architect</p>
 <p class="cli-output">&bull; <strong>Current Role:</strong> DevOps Engineer &bull; Enterprise Cloud &amp; Platform Systems (Jan 2024 &ndash; Present)</p>
 <p class="cli-output">&bull; <strong>Experience:</strong> Nearly 4 years designing, automating, and operating AWS-based infrastructure, Kubernetes container fleets, Jenkins CI/CD, and full observability stacks.</p>
 <p class="cli-output">&bull; <strong>Education:</strong> Bachelor of Information and Communication Technology Honors (BICT), University of Kelaniya Sri Lanka (2019&ndash;2023).</p>
@@ -401,26 +401,26 @@ function initTerminalCli() {
 `,
     repos: () => `
 <p class="cli-output cyan-text">✦ Featured Open-Source Repositories (9 Production Codebases):</p>
-<p class="cli-output">1. <a href="https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform" target="_blank" class="cyan-text"><strong>jmeter-aws-load-testing-platform</strong></a> &mdash; JMeter + Terraform + Jenkins + Docker + AWS automated API load testing</p>
-<p class="cli-output">2. <a href="https://github.com/ChaminduAttanayaka/Observability-on-AWS-EKS-Fargate" target="_blank" class="cyan-text"><strong>Observability-on-AWS-EKS-Fargate</strong></a> &mdash; Prometheus &amp; Grafana on EKS Fargate with Helm &amp; Amazon EFS persistence</p>
-<p class="cli-output">3. <a href="https://github.com/ChaminduAttanayaka/observability-azure-node" target="_blank" class="cyan-text"><strong>observability-azure-node</strong></a> &mdash; Prometheus &amp; Grafana monitoring on Azure AKS worker nodes</p>
-<p class="cli-output">4. <a href="https://github.com/ChaminduAttanayaka/grafana-backup-restore-toolkit" target="_blank" class="cyan-text"><strong>grafana-backup-restore-toolkit</strong></a> &mdash; Bash automation for dashboards, folders, and datasources via HTTP API</p>
-<p class="cli-output">5. <a href="https://github.com/ChaminduAttanayaka/jenkins-kubernetes-hpa-manager" target="_blank" class="cyan-text"><strong>jenkins-kubernetes-hpa-manager</strong></a> &mdash; Automated Jenkins pipeline for Kubernetes HPA CPU/memory autoscaling</p>
-<p class="cli-output">6. <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-poddisruptionbudget-manager" target="_blank" class="cyan-text"><strong>jenkins-eks-poddisruptionbudget-manager</strong></a> &mdash; Production PDB policy management on Amazon EKS</p>
-<p class="cli-output">7. <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-rollout-restart" target="_blank" class="cyan-text"><strong>jenkins-eks-rollout-restart</strong></a> &mdash; Controlled zero-downtime rolling restart pipeline for EKS workloads</p>
-<p class="cli-output">8. <a href="https://github.com/ChaminduAttanayaka/jenkins-ecr-docker-image-builder" target="_blank" class="cyan-text"><strong>jenkins-ecr-docker-image-builder</strong></a> &mdash; Reusable Jenkins CI/CD pipeline for versioned Docker builds to Amazon ECR</p>
-<p class="cli-output">9. <a href="https://github.com/ChaminduAttanayaka/nexus-repository-mirror" target="_blank" class="cyan-text"><strong>nexus-repository-mirror</strong></a> &mdash; Robust Bash automation tool for Sonatype Nexus artifact replication</p>
+<p class="cli-output">1. <a href="https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform" target="_blank" class="cyan-text"><strong>jmeter-aws-load-testing-platform</strong></a> - JMeter + Terraform + Jenkins + Docker + AWS automated API load testing</p>
+<p class="cli-output">2. <a href="https://github.com/ChaminduAttanayaka/Observability-on-AWS-EKS-Fargate" target="_blank" class="cyan-text"><strong>Observability-on-AWS-EKS-Fargate</strong></a> - Prometheus &amp; Grafana on EKS Fargate with Helm &amp; Amazon EFS persistence</p>
+<p class="cli-output">3. <a href="https://github.com/ChaminduAttanayaka/observability-azure-node" target="_blank" class="cyan-text"><strong>observability-azure-node</strong></a> - Prometheus &amp; Grafana monitoring on Azure AKS worker nodes</p>
+<p class="cli-output">4. <a href="https://github.com/ChaminduAttanayaka/grafana-backup-restore-toolkit" target="_blank" class="cyan-text"><strong>grafana-backup-restore-toolkit</strong></a> - Bash automation for dashboards, folders, and datasources via HTTP API</p>
+<p class="cli-output">5. <a href="https://github.com/ChaminduAttanayaka/jenkins-kubernetes-hpa-manager" target="_blank" class="cyan-text"><strong>jenkins-kubernetes-hpa-manager</strong></a> - Automated Jenkins pipeline for Kubernetes HPA CPU/memory autoscaling</p>
+<p class="cli-output">6. <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-poddisruptionbudget-manager" target="_blank" class="cyan-text"><strong>jenkins-eks-poddisruptionbudget-manager</strong></a> - Production PDB policy management on Amazon EKS</p>
+<p class="cli-output">7. <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-rollout-restart" target="_blank" class="cyan-text"><strong>jenkins-eks-rollout-restart</strong></a> - Controlled zero-downtime rolling restart pipeline for EKS workloads</p>
+<p class="cli-output">8. <a href="https://github.com/ChaminduAttanayaka/jenkins-ecr-docker-image-builder" target="_blank" class="cyan-text"><strong>jenkins-ecr-docker-image-builder</strong></a> - Reusable Jenkins CI/CD pipeline for versioned Docker builds to Amazon ECR</p>
+<p class="cli-output">9. <a href="https://github.com/ChaminduAttanayaka/nexus-repository-mirror" target="_blank" class="cyan-text"><strong>nexus-repository-mirror</strong></a> - Robust Bash automation tool for Sonatype Nexus artifact replication</p>
 `,
     certs: () => `
 <p class="cli-output green-text">✦ 12+ Verified Credly &amp; Professional Certifications:</p>
-<p class="cli-output">&bull; <strong>AWS Certified Solutions Architect &ndash; Professional</strong> (SAP-C02) &mdash; <a href="https://www.credly.com/badges/49f4ee4f-9369-45b3-b2ee-5746739dee85/public_url" target="_blank" class="green-text">Verify</a></p>
-<p class="cli-output">&bull; <strong>AWS Certified Solutions Architect &ndash; Associate</strong> (SAA-C03) &mdash; <a href="https://www.credly.com/badges/21e8bd17-01db-4223-a10e-15ed348ce876/public_url" target="_blank" class="green-text">Verify</a></p>
-<p class="cli-output">&bull; <strong>AWS Certified SysOps Administrator &ndash; Associate</strong> (SOA-C02) &mdash; <a href="https://www.credly.com/badges/4eea941d-709c-4107-bb08-5de8dcbe4fec/public_url" target="_blank" class="green-text">Verify</a></p>
-<p class="cli-output">&bull; <strong>Microsoft Certified: Azure Administrator Associate</strong> (AZ-104) &mdash; <a href="https://www.credly.com/badges/86aea91f-c183-4ea8-a518-ca9cedf50ba3/public_url" target="_blank" class="green-text">Verify</a></p>
-<p class="cli-output">&bull; <strong>HashiCorp Certified: Terraform Associate</strong> (003) &mdash; <a href="https://www.credly.com/badges/d39ce3f1-fdfb-45f2-8eb0-0748ac9ffb43/public_url" target="_blank" class="green-text">Verify</a></p>
-<p class="cli-output">&bull; <strong>Aviatrix Multicloud Network Associate</strong> (MCNA) &mdash; <a href="https://www.credly.com/badges/e26d22cc-ae26-4d77-9943-972659f9a9cc/public_url" target="_blank" class="green-text">Verify</a></p>
-<p class="cli-output">&bull; <strong>Google IT Support Professional Certificate</strong> &mdash; <a href="https://www.credly.com/badges/da0ed672-0156-4fd8-8cd5-7cdadde5f765/public_url" target="_blank" class="green-text">Verify</a></p>
-<p class="cli-output">&bull; <strong>Cisco CCNA (Switching, Routing, &amp; Wireless)</strong> &amp; Cybersecurity &mdash; <a href="https://www.credly.com/badges/7fd67e67-83f1-436e-a119-b114feb37bc7/public_url" target="_blank" class="green-text">Verify</a></p>
+<p class="cli-output">&bull; <strong>AWS Certified Solutions Architect &ndash; Professional</strong> (SAP-C02) - <a href="https://www.credly.com/badges/49f4ee4f-9369-45b3-b2ee-5746739dee85/public_url" target="_blank" class="green-text">Verify</a></p>
+<p class="cli-output">&bull; <strong>AWS Certified Solutions Architect &ndash; Associate</strong> (SAA-C03) - <a href="https://www.credly.com/badges/21e8bd17-01db-4223-a10e-15ed348ce876/public_url" target="_blank" class="green-text">Verify</a></p>
+<p class="cli-output">&bull; <strong>AWS Certified SysOps Administrator &ndash; Associate</strong> (SOA-C02) - <a href="https://www.credly.com/badges/4eea941d-709c-4107-bb08-5de8dcbe4fec/public_url" target="_blank" class="green-text">Verify</a></p>
+<p class="cli-output">&bull; <strong>Microsoft Certified: Azure Administrator Associate</strong> (AZ-104) - <a href="https://www.credly.com/badges/86aea91f-c183-4ea8-a518-ca9cedf50ba3/public_url" target="_blank" class="green-text">Verify</a></p>
+<p class="cli-output">&bull; <strong>HashiCorp Certified: Terraform Associate</strong> (003) - <a href="https://www.credly.com/badges/d39ce3f1-fdfb-45f2-8eb0-0748ac9ffb43/public_url" target="_blank" class="green-text">Verify</a></p>
+<p class="cli-output">&bull; <strong>Aviatrix Multicloud Network Associate</strong> (MCNA) - <a href="https://www.credly.com/badges/e26d22cc-ae26-4d77-9943-972659f9a9cc/public_url" target="_blank" class="green-text">Verify</a></p>
+<p class="cli-output">&bull; <strong>Google IT Support Professional Certificate</strong> - <a href="https://www.credly.com/badges/da0ed672-0156-4fd8-8cd5-7cdadde5f765/public_url" target="_blank" class="green-text">Verify</a></p>
+<p class="cli-output">&bull; <strong>Cisco CCNA (Switching, Routing, &amp; Wireless)</strong> &amp; Cybersecurity - <a href="https://www.credly.com/badges/7fd67e67-83f1-436e-a119-b114feb37bc7/public_url" target="_blank" class="green-text">Verify</a></p>
 <p class="cli-output">&bull; <em>Following:</em> Certified Kubernetes Administrator (CKA)</p>
 `,
     exp: () => `
@@ -768,3 +768,17 @@ function initMobileNavigation() {
   }, { passive: true });
 }
 
+
+
+// Live public repository count (excludes the profile README repo), with the static number as fallback.
+(function updateRepoCount() {
+  const el = document.getElementById('oss-repo-count');
+  if (!el || !window.fetch) return;
+  fetch('https://api.github.com/users/ChaminduAttanayaka/repos?per_page=100&type=owner')
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((repos) => {
+      const count = repos.filter((r) => !r.fork && !r.archived && r.name !== 'ChaminduAttanayaka').length;
+      if (count > 0) el.textContent = String(count);
+    })
+    .catch(() => { /* keep the static fallback */ });
+})();
