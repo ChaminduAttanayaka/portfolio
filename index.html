@@ -842,111 +842,59 @@
             </div>
           </div>
 
-          <!-- 5. jenkins-kubernetes-hpa-manager -->
-          <div class="repo-card glow-hover-card" data-category="cicd kubernetes cloud" id="repo-jenkins-hpa">
+          <!-- 5. terraform-aws-eks-baseline -->
+          <div class="repo-card glow-hover-card" data-category="terraform cloud kubernetes" id="repo-terraform-eks">
             <div class="repo-card-top">
-              <div class="repo-type-icon jenkins-icon">
-                <i class="devicon-jenkins-line colored"></i>
+              <div class="repo-type-icon tf-icon">
+                <i class="devicon-terraform-plain colored"></i>
               </div>
-              <span class="repo-status-badge">Public &bull; Autoscaling</span>
+              <span class="repo-status-badge">Public &bull; Infrastructure as Code</span>
             </div>
-            <h3 class="repo-heading">jenkins-kubernetes-hpa-manager</h3>
+            <h3 class="repo-heading">terraform-aws-eks-baseline</h3>
             <p class="repo-paragraph">
-              Production-ready Jenkins pipeline for automated Kubernetes HPA management with CPU and memory-based autoscaling, deployment discovery, validation, and AWS EKS integration.
+              Terraform module for a secure Amazon EKS baseline: multi-AZ VPC, KMS-encrypted cluster with a private endpoint by default, managed nodes, Fargate, IRSA and core add-ons, tested with mocked providers and scanned with Trivy.
             </p>
             <div class="repo-tags-wrap">
-              <span class="rtag"><i class="devicon-jenkins-line colored"></i> Jenkins</span>
-              <span class="rtag"><i class="devicon-kubernetes-plain colored"></i> Kubernetes HPA</span>
+              <span class="rtag"><i class="devicon-terraform-plain colored"></i> Terraform</span>
               <span class="rtag"><i class="devicon-amazonwebservices-plain colored"></i> AWS EKS</span>
-              <span class="rtag">Autoscaling</span>
+              <span class="rtag">Security by default</span>
+              <span class="rtag">terraform test</span>
             </div>
             <div class="repo-card-bottom">
-              <a href="https://github.com/ChaminduAttanayaka/jenkins-kubernetes-hpa-manager" target="_blank" rel="noreferrer" class="repo-github-link">
+              <a href="https://github.com/ChaminduAttanayaka/terraform-aws-eks-baseline" target="_blank" rel="noreferrer" class="repo-github-link">
                 <span>View on GitHub</span>
                 <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
             </div>
           </div>
 
-          <!-- 6. jenkins-eks-poddisruptionbudget-manager -->
-          <div class="repo-card glow-hover-card" data-category="cicd kubernetes cloud" id="repo-jenkins-pdb">
-            <div class="repo-card-top">
-              <div class="repo-type-icon k8s-icon">
-                <i class="devicon-kubernetes-plain colored"></i>
-              </div>
-              <span class="repo-status-badge">Public &bull; High Availability</span>
-            </div>
-            <h3 class="repo-heading">jenkins-eks-poddisruptionbudget-manager</h3>
-            <p class="repo-paragraph">
-              Automated Jenkins pipeline for generating and managing Kubernetes PodDisruptionBudgets across Amazon EKS workloads with configurable availability policies and optional AWS IAM role assumption.
-            </p>
-            <div class="repo-tags-wrap">
-              <span class="rtag"><i class="devicon-jenkins-line colored"></i> Jenkins</span>
-              <span class="rtag"><i class="devicon-kubernetes-plain colored"></i> Kubernetes PDB</span>
-              <span class="rtag"><i class="devicon-amazonwebservices-plain colored"></i> Amazon EKS</span>
-              <span class="rtag">IAM Roles</span>
-            </div>
-            <div class="repo-card-bottom">
-              <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-poddisruptionbudget-manager" target="_blank" rel="noreferrer" class="repo-github-link">
-                <span>View on GitHub</span>
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- 7. jenkins-eks-rollout-restart -->
-          <div class="repo-card glow-hover-card" data-category="cicd kubernetes cloud" id="repo-jenkins-rollout">
+          <!-- 6. jenkins-eks-ops-toolkit -->
+          <div class="repo-card glow-hover-card" data-category="cicd kubernetes cloud" id="repo-jenkins-eks-ops">
             <div class="repo-card-top">
               <div class="repo-type-icon jenkins-icon">
                 <i class="devicon-jenkins-line colored"></i>
               </div>
-              <span class="repo-status-badge">Public &bull; Zero Downtime</span>
+              <span class="repo-status-badge">Public &bull; EKS Operations</span>
             </div>
-            <h3 class="repo-heading">jenkins-eks-rollout-restart</h3>
+            <h3 class="repo-heading">jenkins-eks-ops-toolkit</h3>
             <p class="repo-paragraph">
-              Safe Jenkins pipeline for controlled Kubernetes workload restarts on Amazon EKS with dry-run mode, approval gates, and automated rollout verification.
+              Four Jenkins pipelines for Amazon EKS day-2 operations: HPA and PodDisruptionBudget management, safe rollout restarts and ECR image builds, with dry runs, approvals and rollout verification.
             </p>
             <div class="repo-tags-wrap">
               <span class="rtag"><i class="devicon-jenkins-line colored"></i> Jenkins</span>
-              <span class="rtag"><i class="devicon-kubernetes-plain colored"></i> Amazon EKS</span>
-              <span class="rtag">Rollout Verification</span>
-              <span class="rtag">Zero-Downtime</span>
+              <span class="rtag"><i class="devicon-kubernetes-plain colored"></i> Kubernetes</span>
+              <span class="rtag"><i class="devicon-amazonwebservices-plain colored"></i> AWS EKS</span>
+              <span class="rtag"><i class="devicon-docker-plain colored"></i> Amazon ECR</span>
             </div>
             <div class="repo-card-bottom">
-              <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-rollout-restart" target="_blank" rel="noreferrer" class="repo-github-link">
+              <a href="https://github.com/ChaminduAttanayaka/jenkins-eks-ops-toolkit" target="_blank" rel="noreferrer" class="repo-github-link">
                 <span>View on GitHub</span>
                 <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
             </div>
           </div>
 
-          <!-- 8. jenkins-ecr-docker-image-builder -->
-          <div class="repo-card glow-hover-card" data-category="cicd cloud" id="repo-jenkins-ecr">
-            <div class="repo-card-top">
-              <div class="repo-type-icon docker-icon">
-                <i class="devicon-docker-plain colored"></i>
-              </div>
-              <span class="repo-status-badge">Public &bull; Container CI/CD</span>
-            </div>
-            <h3 class="repo-heading">jenkins-ecr-docker-image-builder</h3>
-            <p class="repo-paragraph">
-              Reusable Jenkins CI/CD pipeline for building Docker images and publishing versioned releases to Amazon ECR, with secure credential handling and configurable build parameters.
-            </p>
-            <div class="repo-tags-wrap">
-              <span class="rtag"><i class="devicon-jenkins-line colored"></i> Jenkins</span>
-              <span class="rtag"><i class="devicon-docker-plain colored"></i> Docker</span>
-              <span class="rtag"><i class="devicon-amazonwebservices-plain colored"></i> Amazon ECR</span>
-              <span class="rtag">Image Tagging</span>
-            </div>
-            <div class="repo-card-bottom">
-              <a href="https://github.com/ChaminduAttanayaka/jenkins-ecr-docker-image-builder" target="_blank" rel="noreferrer" class="repo-github-link">
-                <span>View on GitHub</span>
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- 9. nexus-repository-mirror -->
+          <!-- 7. nexus-repository-mirror -->
           <div class="repo-card glow-hover-card" data-category="cicd monitoring" id="repo-nexus-mirror">
             <div class="repo-card-top">
               <div class="repo-type-icon bash-icon">
