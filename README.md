@@ -1,4 +1,4 @@
-# Chamindu Attanayaka — Animated DevOps Portfolio
+# Chamindu Attanayaka | Animated DevOps Portfolio
 
 A full one-page web version of the GitHub profile dashboard.
 
@@ -20,11 +20,11 @@ A full one-page web version of the GitHub profile dashboard.
 
 No build tools are required.
 
-### Option 1 — Open directly
+### Option 1 | Open directly
 
 Open `index.html` in a modern browser.
 
-### Option 2 — Local HTTP server
+### Option 2 | Local HTTP server
 
 ```bash
 python3 -m http.server 8080
@@ -38,7 +38,7 @@ http://localhost:8080
 
 ## Deploy to Cloudflare Pages
 
-### Method 1 — Git Integration (Recommended)
+### Method 1 | Git Integration (Recommended)
 1. Push your repository to **GitHub** or **GitLab**.
 2. Go to the **Cloudflare Dashboard** → **Workers & Pages** → **Create application** → **Pages** → **Connect to Git**.
 3. Select your repository.
@@ -49,7 +49,7 @@ http://localhost:8080
    - **Deploy command**: *(leave blank)*
 5. Click **Save and Deploy**.
 
-### Method 2 — Direct Upload via Wrangler CLI
+### Method 2 | Direct Upload via Wrangler CLI
 ```bash
 npm run build
 npx wrangler pages deploy ./dist --project-name=chamindu-devops-portfolio
@@ -58,7 +58,7 @@ npx wrangler pages deploy ./dist --project-name=chamindu-devops-portfolio
 ## Deploy to GitHub Pages
 
 1. Create a normal repository, for example `devops-portfolio`.
-2. Upload all files from this package.
+2. Upload all files from this repository.
 3. Commit and push to `main`.
 4. Open **Settings → Pages**.
 5. Under **Build and deployment**, select **Deploy from a branch**.
@@ -84,3 +84,7 @@ The website uses normal browser-supported CSS and JavaScript animations, includi
 - scroll reveal transitions
 
 Unlike a GitHub README SVG, these run as normal webpage animations.
+
+## License
+
+Source code is released under the [MIT License](LICENSE). Personal content such as the profile photo, certification badges and biography is not licensed for reuse.
