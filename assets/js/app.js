@@ -402,7 +402,7 @@ function initTerminalCli() {
     repos: () => `
 <p class="cli-output cyan-text">✦ Featured Open-Source Repositories (9 Production Codebases):</p>
 <p class="cli-output">1. <a href="https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform" target="_blank" class="cyan-text"><strong>jmeter-aws-load-testing-platform</strong></a> - JMeter + Terraform + Jenkins + Docker + AWS automated API load testing</p>
-<p class="cli-output">2. <a href="https://github.com/ChaminduAttanayaka/Observability-on-AWS-EKS-Fargate" target="_blank" class="cyan-text"><strong>Observability-on-AWS-EKS-Fargate</strong></a> - Prometheus &amp; Grafana on EKS Fargate with Helm &amp; Amazon EFS persistence</p>
+<p class="cli-output">2. <a href="https://github.com/ChaminduAttanayaka/observability-eks-fargate" target="_blank" class="cyan-text"><strong>observability-eks-fargate</strong></a> - Prometheus &amp; Grafana on EKS Fargate with Helm &amp; Amazon EFS persistence</p>
 <p class="cli-output">3. <a href="https://github.com/ChaminduAttanayaka/observability-azure-node" target="_blank" class="cyan-text"><strong>observability-azure-node</strong></a> - Prometheus &amp; Grafana monitoring on Azure AKS worker nodes</p>
 <p class="cli-output">4. <a href="https://github.com/ChaminduAttanayaka/grafana-backup-restore-toolkit" target="_blank" class="cyan-text"><strong>grafana-backup-restore-toolkit</strong></a> - Bash automation for dashboards, folders, and datasources via HTTP API</p>
 <p class="cli-output">5. <a href="https://github.com/ChaminduAttanayaka/jenkins-kubernetes-hpa-manager" target="_blank" class="cyan-text"><strong>jenkins-kubernetes-hpa-manager</strong></a> - Automated Jenkins pipeline for Kubernetes HPA CPU/memory autoscaling</p>
